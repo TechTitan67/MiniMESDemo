@@ -1,0 +1,47 @@
+[
+  {
+    "FiberId": "FIB-821",
+    "Timestamp": "2026-01-12T00:18:21.8326082Z",
+    "Results": {},
+    "Pass": false,
+    "Bench": null
+  },
+  {
+    "FiberId": "FIB-617",
+    "Timestamp": "2026-01-12T00:18:34.3455198Z",
+    "Results": {},
+    "Pass": false,
+    "Bench": null
+  },
+  {
+    "FiberId": "FIB-354",
+    "Timestamp": "2026-01-12T00:21:34.7490589Z",
+    "Results": {},
+    "Pass": false,
+    "Bench": null
+  },
+  {
+    "FiberId": "FIB-152",
+    "Timestamp": "2026-01-12T00:26:55.972207Z",
+    "Results": {
+      "InsertionLoss": "0.105",
+      "ReturnLoss": "48.09",
+      "Continuity": "false",
+      "Temperature": "21.8"
+    },
+    "Pass": false,
+    "Bench": "Bench-1"
+  },
+  {
+    "FiberId": "FIB-065",
+    "Timestamp": "2026-01-12T00:28:45.4868886Z",
+    "Results": {
+      "InsertionLoss": "0.571",
+      "ReturnLoss": "48.42",
+      "Continuity": "false",
+      "Temperature": "23.9"
+    },
+    "Pass": false,
+    "Bench": "Bench-1"
+  }
+]

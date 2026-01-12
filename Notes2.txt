@@ -1,0 +1,9 @@
+﻿Reminder: What’s wired up
+
+TestBench.Simulator (.NET Framework 4.8)
+        ↓ MSMQ                              lightweight .NET Framework bridge reads MSMQ
+MsmqBridge (.NET Framework 4.8)
+        ↓ HTTP POST                         Msmq Bridge forwards messages to a modern .NET 8 MES via HTTP
+MES.WebApi (.NET 8)
+        ↑ In-memory store
+        ↑ Minimal API
